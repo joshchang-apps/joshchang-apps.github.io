@@ -1,0 +1,19 @@
+:root{--brand:#0B5D4B;--gold:#A9822F;--bg:#F5F4EF;--text:#14201C;--sub:#5F6B67;--line:#E6E3DA}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:16px}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+header img{width:56px;height:56px;border-radius:13px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+header .t{font-size:22px;font-weight:700}
+header .s{color:var(--sub);font-size:14px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 8px;color:var(--brand)}
+p,li{color:var(--text)}
+.muted{color:var(--sub);font-size:14px}
+.card{background:#fff;border-radius:16px;padding:20px 22px;margin:14px 0;box-shadow:0 2px 10px rgba(43,42,34,.05)}
+a{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:10px 18px;border-radius:12px;font-weight:600;margin:4px 8px 4px 0}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+footer{margin-top:48px;color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+details{background:#fff;border-radius:14px;padding:14px 18px;margin:10px 0;box-shadow:0 2px 10px rgba(43,42,34,.04)}
+summary{font-weight:600;cursor:pointer}
