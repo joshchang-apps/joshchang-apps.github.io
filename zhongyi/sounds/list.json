@@ -3,48 +3,48 @@
   "id": "on_ode",
   "name": "Ode to Joy",
   "by": "Beethoven",
-  "file": "ode.wav"
+  "file": "ode.caf"
  },
  {
   "id": "on_elise",
   "name": "Für Elise",
   "by": "Beethoven",
-  "file": "elise.wav"
+  "file": "elise.caf"
  },
  {
   "id": "on_canon",
   "name": "Canon in D",
   "by": "Pachelbel",
-  "file": "canon.wav"
+  "file": "canon.caf"
  },
  {
   "id": "on_morning",
   "name": "Morning Mood",
   "by": "Grieg",
-  "file": "morning.wav"
+  "file": "morning.caf"
  },
  {
   "id": "on_spring",
   "name": "Spring (Four Seasons)",
   "by": "Vivaldi",
-  "file": "spring.wav"
+  "file": "spring.caf"
  },
  {
   "id": "on_sakura",
   "name": "Sakura Sakura",
   "by": "Japanese folk song",
-  "file": "sakura.wav"
+  "file": "sakura.caf"
  },
  {
   "id": "on_jasmine",
   "name": "Mo Li Hua (Jasmine)",
   "by": "Chinese folk song",
-  "file": "jasmine.wav"
+  "file": "jasmine.caf"
  },
  {
   "id": "on_greens",
   "name": "Greensleeves",
   "by": "English folk song",
-  "file": "greens.wav"
+  "file": "greens.caf"
  }
 ]
